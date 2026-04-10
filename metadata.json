@@ -1,0 +1,5 @@
+{
+  "name": "VoxGemini 2.0 - Larger Text To Speech with More Functionality",
+  "description": "A high-fidelity text-to-speech studio powered by Gemini. Upload long-form content, choose from professional voices, and generate human-like audio with custom styles and speeds.",
+  "requestFramePermissions": []
+}
